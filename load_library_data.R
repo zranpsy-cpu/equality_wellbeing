@@ -9,20 +9,10 @@ install.packages(c(
   "skimr",        # quick data summaries
   "readxl"        # in case any source files are .xlsx
 ))
-install.packages("WDI")
+
 renv::snapshot()
 
-library(WDI)
 
-gini_raw <- WDI(
-  country = "all",
-  indicator = "SI.POV.GINI",
-  start = 1980,
-  end = 2023,
-  extra = TRUE
-)
-
-saveRDS(gini_raw, "data/raw/worldbank/gini_worldbank.rds")
 
 
 
