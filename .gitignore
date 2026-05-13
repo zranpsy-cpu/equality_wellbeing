@@ -1,0 +1,5 @@
+renv/
+data/raw/
+data/processed/
+outputs/
+.Rproj.user/
